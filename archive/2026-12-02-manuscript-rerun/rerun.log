@@ -1,0 +1,501 @@
+dft/transitions_E_eV.npy: OK
+dft/transitions_f.npy: OK
+dft/transitions_meta.json: OK
+dft/omega0_rad_s.npy: OK
+dft/d_eff_Cm.npy: OK
+dft/E0_eV.npy: OK
+dft/f0.npy: OK
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+
+[OK] Wrote validation report: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/validation_20261202_144327_533630.json
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/validate_sbup3.py --ref-csv analysis/data/gaas_exp_jellison_1992.csv
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[OK] Wrote manifest: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/run_20261202_144327.json
+[OK] Wrote env recommendations: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/polarization_primary_jellison.env
+[OK] Wrote calibration report: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/calibration_primary_jellison.json
+fit_mode = physical
+response_source = probe
+best_ratio = 9.549925860214e-01
+recommended_density_m3 = 1.679399013900e+28
+recommended_osc_norm_factor = 9.592641193253e-01
+recommended_scale = 1.000000000000e+00
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[OK] Wrote validation report: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/linearity/validation_20261202_144328_502394.json
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[OK] Wrote validation report: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/convergence/validation_20261202_144329_909819.json
+
+[OK] Wrote validation report: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/aspnes/validation_20261202_144343_009019.json
+[INFO] No feedback field found; using internal Gaussian pulse.
+
+SBUP3 SBE initialized with TDDFT parameters
+-------------------------------------------
+omega0_scalar = 9.988e+14 rad/s
+E0_scalar     = 0.657 eV
+|d|_scalar    = 2.371e-30 C*m (0.71 D)
+N_density     = 1.759e+28 1/m^3 (P scale = 1.000e+00)
+osc_norm      = 9.593e-01
+n_transitions = 16
+transition span = 1.482 -> 2.964 eV, sum f = 9.593e-01
+transition source = /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy
+
+SBE propagation complete.
+Saved:
+  time_s.npy
+  E_t.npy
+  polarization.npy
+  population.npy
+  omega_rad_s.npy
+  chi_eff_complex.npy
+  chi_eff_real.npy
+  chi_eff_imag.npy
+  chi_support_mask.npy
+  alpha_rel.npy
+  n_rel.npy
+  alpha_m_inv.npy
+  kappa.npy
+  n_real.npy
+
+Probe-mode outputs:
+  probe_time_s.npy
+  probe_E_t.npy
+  probe_polarization.npy
+  probe_population.npy
+  probe_omega_rad_s.npy
+  probe_chi_eff_complex.npy
+  probe_chi_eff_real.npy
+  probe_chi_eff_imag.npy
+  probe_chi_support_mask.npy
+  probe_alpha_rel.npy
+  probe_n_rel.npy
+  probe_alpha_m_inv.npy
+  probe_kappa.npy
+  probe_n_real.npy
+  transition_model.json
+SBUP³ UPPE 2D propagation (SBE-coupled)
+--------------------------------------
+UPPE 2D propagation complete.
+Saved to /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/uppe/outputs
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe/sbe_rk4.py
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/sbe
+
+[CMD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/.venv-release/bin/python -m uppe.uppe_2d
+[CWD] /Users/dela/Dennis/sbup3-manuscript-rerun-20261202
+
+[OK] Wrote manifest: /Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/reports/study_rerun_20261202/restore/run_20261202_144345.json
+sbe/E_t.npy: OK
+sbe/alpha_m_inv.npy: OK
+sbe/alpha_rel.npy: OK
+sbe/chi_eff_complex.npy: OK
+sbe/chi_eff_imag.npy: OK
+sbe/chi_eff_real.npy: OK
+sbe/chi_support_mask.npy: OK
+sbe/kappa.npy: OK
+sbe/n_real.npy: OK
+sbe/n_rel.npy: OK
+sbe/omega_rad_s.npy: OK
+sbe/polarization.npy: OK
+sbe/population.npy: OK
+sbe/probe_E_t.npy: OK
+sbe/probe_alpha_m_inv.npy: OK
+sbe/probe_alpha_rel.npy: OK
+sbe/probe_chi_eff_complex.npy: OK
+sbe/probe_chi_eff_imag.npy: OK
+sbe/probe_chi_eff_real.npy: OK
+sbe/probe_chi_support_mask.npy: OK
+sbe/probe_kappa.npy: OK
+sbe/probe_n_real.npy: OK
+sbe/probe_n_rel.npy: OK
+sbe/probe_omega_rad_s.npy: OK
+sbe/probe_polarization.npy: OK
+sbe/probe_population.npy: OK
+sbe/probe_time_s.npy: OK
+sbe/time_s.npy: OK
+sbe/transition_d_eff_Cm_used.npy: OK
+sbe/transition_energy_eV_used.npy: OK
+sbe/transition_omega_rad_s_used.npy: OK
+sbe/transition_osc_used.npy: OK
+sbe/transition_weight_used.npy: OK
+uppe/outputs/E_xt_out.npy: OK
+uppe/outputs/time_s.npy: OK
+uppe/outputs/x_m.npy: OK
+rerun complete at commit 624c32e292bbf9ab7ab62050f1b2aac78fc9ab2a; reports in analysis/reports/study_rerun_20261202
