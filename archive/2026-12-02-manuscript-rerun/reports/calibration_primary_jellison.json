@@ -1,0 +1,119 @@
+{
+  "timestamp_utc": "20261202_144328",
+  "reference_csv": "/Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/data/gaas_exp_jellison_1992.csv",
+  "response_source": "probe",
+  "fit_mode": "physical",
+  "fit_channels": [
+    "alpha",
+    "n"
+  ],
+  "weights": {
+    "alpha": 1.0,
+    "n": 1.0,
+    "chi_real": 1.0,
+    "chi_imag": 1.0
+  },
+  "fit": {
+    "mode": "physical",
+    "best_on_boundary": false,
+    "best_on_density_boundary": false,
+    "best_on_osc_boundary": false,
+    "objective_total": 0.5515833153396797,
+    "objective_data": 0.547716921816756,
+    "objective_prior": 0.07732787045847372,
+    "channel_metrics": {
+      "alpha": {
+        "energy_min_eV": 1.5715537238681454,
+        "energy_max_eV": 2.977680739960696,
+        "rmse": 26922118.4158666,
+        "rmse_norm": 0.47457378849900256,
+        "mae": 20661692.746997066,
+        "mae_norm": 0.36421717088822675,
+        "n_points": 84
+      },
+      "n": {
+        "energy_min_eV": 1.5715537238681454,
+        "energy_max_eV": 2.977680739960696,
+        "rmse": 3.1986710040529927,
+        "rmse_norm": 0.6208600551345095,
+        "mae": 3.132651794703149,
+        "mae_norm": 0.608045767605425,
+        "n_points": 84
+      }
+    },
+    "search": {
+      "density_m3_min": 1.758546651023198e+27,
+      "density_m3_max": 1.758546651023198e+29,
+      "density_points": 101,
+      "osc_norm_min": 0.5,
+      "osc_norm_max": 2.0,
+      "osc_points": 101
+    },
+    "priors": {
+      "density_prior_m3": 1.758546651023198e+28,
+      "density_rel_sigma": 0.25,
+      "osc_prior": 1.0,
+      "osc_rel_sigma": 0.25,
+      "prior_weight": 0.05
+    },
+    "uncertainty": {
+      "delta68": 0.02,
+      "delta95": 0.05,
+      "bounds68": {
+        "count": 96,
+        "density_m3_min": 1.531630104280412e+28,
+        "density_m3_max": 1.9282080597475516e+28,
+        "osc_norm_min": 0.8467453123625271,
+        "osc_norm_max": 1.1019051158766107,
+        "ratio_min": 0.8014499396214951,
+        "ratio_max": 1.1699432586455074
+      },
+      "bounds95": {
+        "count": 240,
+        "density_m3_min": 1.3968632569875493e+28,
+        "density_m3_max": 2.1142380951407418e+28,
+        "osc_norm_min": 0.7791645796604998,
+        "osc_norm_max": 1.1974787046189286,
+        "ratio_min": 0.7240924194627416,
+        "ratio_max": 1.318882176297354
+      }
+    }
+  },
+  "base_state": {
+    "base_scale": 1.0,
+    "base_density_m3": 1.758546651023198e+28,
+    "base_osc_norm_factor": 0.9592641193252643,
+    "pair_density_m3": 2.213879066798629e+28,
+    "transition_model": {
+      "multi_enable": true,
+      "source": "/Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy",
+      "n_transitions": 16,
+      "energy_min_eV": 1.482068,
+      "energy_max_eV": 2.964497,
+      "n_transitions_used": 16,
+      "oscillator_sum_used": 0.9592641193252643,
+      "density_m3": 1.758546651023198e+28,
+      "polarization_scale": 1.0,
+      "osc_norm_factor": 0.9592641193252643,
+      "chi_eps": 1e-12,
+      "response_power_cutoff": 1.0,
+      "chi_max_ev": 3.0,
+      "probe_enable": true,
+      "probe_e_field_ampl": 50000.0,
+      "probe_t0_fs": 25.0,
+      "probe_tau_fs": 0.35,
+      "probe_omega_l": 0.0,
+      "probe_chi_eps": 1e-12,
+      "probe_response_power_cutoff": 1.0,
+      "probe_chi_min_ev": 1.5,
+      "probe_chi_max_ev": 3.0
+    }
+  },
+  "best_ratio": 0.9549925860214369,
+  "recommended_density_m3": 1.6793990138999812e+28,
+  "recommended_osc_norm_factor": 0.9592641193252643,
+  "recommended_scale": 1.0,
+  "recommended_effective_factor_scale_density_osc": 1.610987216064483e+28,
+  "target_density_m3": null,
+  "recommended_scale_for_target_density": null
+}

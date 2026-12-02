@@ -1,0 +1,143 @@
+{
+  "timestamp_utc": "20261202_144343_009019",
+  "git": {
+    "commit": "624c32e292bbf9ab7ab62050f1b2aac78fc9ab2a",
+    "dirty": false
+  },
+  "scaling": {
+    "density_m3": "1.758546651023198e+28",
+    "polarization_scale": "1"
+  },
+  "sweep": [],
+  "metrics": {
+    "dt_in_s": 2.5e-18,
+    "dt_out_s": 2.5e-18,
+    "dx_m": 3.90625000000001e-08,
+    "finite": {
+      "E_t": {
+        "nan": 0,
+        "inf": 0
+      },
+      "P_t": {
+        "nan": 0,
+        "inf": 0
+      },
+      "n_t": {
+        "nan": 0,
+        "inf": 0
+      },
+      "E_xt": {
+        "nan": 0,
+        "inf": 0
+      },
+      "chi_r": {
+        "nan": 9991,
+        "inf": 0
+      },
+      "chi_i": {
+        "nan": 9991,
+        "inf": 0
+      },
+      "alpha": {
+        "nan": 9991,
+        "inf": 0
+      }
+    },
+    "response_support": {
+      "coverage_fraction": 0.000999900009999,
+      "max_energy_eV": 0.9098468927657682
+    },
+    "probe_response": {
+      "available": true,
+      "coverage_fraction": 0.0017998200179982,
+      "min_energy_eV": 1.5715537238681454,
+      "max_energy_eV": 2.977680739960696
+    },
+    "dephasing": {
+      "tail_max_over_peak": 0.1400282183086024,
+      "tail_mean": 9.21054461117993e-07,
+      "decay_slope": -624075979220955.6
+    },
+    "spectral": {
+      "input_centroid_eV": 0.6574439924561943,
+      "input_rms_width_eV": 0.0974556416919557,
+      "output_centroid_eV": 0.6103579923410011,
+      "output_rms_width_eV": 0.14733034486590765
+    },
+    "energy_proxy": {
+      "mean": 44051727.22301965,
+      "min": 250008.8753598328,
+      "max": 347402342.494166,
+      "std": 76352856.47609565,
+      "drift_rel": 7.880561228877274,
+      "std_rel": 1.7332545461735431
+    },
+    "feedback_rel_l2": null,
+    "transition_model": {
+      "multi_enable": true,
+      "source": "/Users/dela/Dennis/sbup3-manuscript-rerun-20261202/dft/transitions_E_eV.npy",
+      "n_transitions": 16,
+      "energy_min_eV": 1.482068,
+      "energy_max_eV": 2.964497,
+      "n_transitions_used": 16,
+      "oscillator_sum_used": 0.9592641193252643,
+      "density_m3": 1.758546651023198e+28,
+      "polarization_scale": 1.0,
+      "osc_norm_factor": 0.9592641193252643,
+      "chi_eps": 0.001,
+      "response_power_cutoff": 0.999,
+      "chi_max_ev": 3.0,
+      "probe_enable": true,
+      "probe_e_field_ampl": 50000.0,
+      "probe_t0_fs": 25.0,
+      "probe_tau_fs": 0.35,
+      "probe_omega_l": 0.0,
+      "probe_chi_eps": 1e-06,
+      "probe_response_power_cutoff": 1.0,
+      "probe_chi_min_ev": 1.5,
+      "probe_chi_max_ev": 3.0
+    },
+    "transition_summary": {
+      "n_transitions": 16,
+      "energy_min_eV": 1.482068,
+      "energy_max_eV": 2.964497,
+      "osc_sum": 0.9592641193252643
+    }
+  },
+  "baseline": {
+    "path": "/Users/dela/Dennis/sbup3-manuscript-rerun-20261202/analysis/data/gaas_exp_aspnes_1986.csv",
+    "response_source": "probe",
+    "metrics": {
+      "alpha": {
+        "energy_min_eV": 1.5715537238681454,
+        "energy_max_eV": 2.977680739960696,
+        "scale": -1.0407999503742273,
+        "rmse": 13026867.638522618,
+        "rmse_norm": 0.2575048333689549,
+        "rmse_shape": 0.8305876166666915,
+        "n_points": 14
+      },
+      "alpha_abs": {
+        "energy_min_eV": 1.5715537238681454,
+        "energy_max_eV": 2.977680739960696,
+        "scale": 1.0407999503742273,
+        "rmse": 13026867.638522618,
+        "rmse_norm": 0.2575048333689549,
+        "rmse_shape": 0.41706195336538643,
+        "n_points": 14
+      },
+      "n": {
+        "energy_min_eV": 1.5715537238681454,
+        "energy_max_eV": 2.977680739960696,
+        "scale": 3.703714847833479,
+        "rmse": 1.3279294187547614,
+        "rmse_norm": 0.26285222065612857,
+        "rmse_shape": 0.2943941381980083,
+        "n_points": 14
+      }
+    },
+    "recommended_polarization_scale": 1.0407999503742273,
+    "recommended_source": "alpha_abs"
+  },
+  "linear_check": null
+}
