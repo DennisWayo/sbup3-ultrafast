@@ -217,11 +217,24 @@ def main() -> None:
     base = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description="Regenerate figures from pinned study artifacts")
     parser.add_argument("--out-dir", type=Path, default=base / "analysis/figures/study_20260520")
-    out_dir = parser.parse_args().out_dir
+    parser.add_argument(
+        "--paths-json",
+        type=Path,
+        default=None,
+        help="JSON object overriding study input paths by key (run, cal, val_jel, val_asp, "
+        "val_linear, val_conv, ...); relative paths resolve against the repository root",
+    )
+    args = parser.parse_args()
+    out_dir = args.out_dir
     out_dir.mkdir(parents=True, exist_ok=True)
     _set_pub_style()
 
     p = _load_study_paths(base)
+    if args.paths_json:
+        for key, value in json.loads(args.paths_json.read_text()).items():
+            if key not in p:
+                raise SystemExit(f"unknown study path key: {key}")
+            p[key] = base / value
     run = _load_json(p["run"])
     cal = _load_json(p["cal"])
     val_jel = _load_json(p["val_jel"])
