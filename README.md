@@ -1,112 +1,104 @@
-## SBUP3-Ultrafast
+# SBUP³-Ultrafast
 
-SBUP3-Ultrafast is a research workflow for modeling femtosecond light interaction with bulk GaAs by coupling microscopic carrier dynamics to macroscopic pulse propagation. The repository combines transition inputs, a multi-transition Semiconductor Bloch Equation solver, a UPPE propagation stage, and validation plus plotting utilities into one reproducible pipeline. It is designed for practical collaboration: colleagues can run, inspect, and compare results with minimal setup while still keeping access to advanced calibration, dispersion, and DFT regeneration paths. Outputs include time-domain fields, optical-response spectra, convergence metrics, publication-ready figures, and machine-readable reports for downstream analysis, benchmarking, and traceability across experiments in shared collaborative development cycles.
+SBUP³ couples semiconductor Bloch equations (SBE) to a unidirectional
+pulse-propagation equation (UPPE) for femtosecond pulses in bulk GaAs. A
+periodic PBE dielectric spectrum is reduced to 16 effective oscillators, their
+Bloch dynamics give the polarization, and that polarization drives a real-field
+propagator. Every stage writes its arrays, a metadata record and SHA-256
+checksums.
 
-Use one command from the repo root:
+![SBUP³ workflow](docs/figures/workflow.png)
+
+## Install
+
+Python 3.10 or newer with NumPy and Matplotlib.
 
 ```bash
-./run_all.sh
+git clone https://github.com/DennisWayo/sbup3-ultrafast.git
+cd sbup3-ultrafast
 ```
 
-This runs end to end:
-- dependency setup/check
-- SBE
-- UPPE
-- plots
-- validation report
-
-## Requirements
-
-- Python 3.10+
-- `bash`
-- For optional DFT regeneration only: GPAW in a conda environment
-
-## Installation
-
-Conda:
+`run_all.sh` creates `.venv` and installs these for you. To use conda instead:
 
 ```bash
 conda env create -f environment.yml
 conda activate sbup3
 ```
 
-Local venv:
-
-```bash
-python3 -m venv .venv
-.venv/bin/pip install numpy matplotlib
-```
-
-## Quickstart
-
-Default portable run:
+## Run
 
 ```bash
 ./run_all.sh
 ```
 
-Common variants:
+This runs SBE, then UPPE, then plots and validation, and takes about ten
+seconds. Figures go to `analysis/figures/` and JSON reports to
+`analysis/reports/`.
+
+Common options:
 
 ```bash
-# Coupled loop mode
-./run_all.sh --mode coupling -- --iters 3
-
-# Full mode (sequential + coupling)
-./run_all.sh --mode full
-
-# Use an existing Python env without creating/updating .venv
-./run_all.sh --no-setup --python /path/to/python
+./run_all.sh --mode coupling            # iterative SBE-UPPE loop
+./run_all.sh --mode full                # sequential and coupled runs
+./run_all.sh --no-setup --python PATH   # use an existing Python
+./run_all.sh --help                     # all options
 ```
 
-Optional DFT regeneration (requires GPAW env):
-
-```bash
-./run_all.sh --run-dft --dft-env gpaw --mode sequential
-```
-
-## Direct Pipeline
-
-If you prefer direct Python entry points:
-
-```bash
-# Sequential SBE -> UPPE + plots + validation
-python analysis/run_pipeline.py --mode sequential --plots --validate
-
-# Coupling + plots + validation
-python analysis/run_pipeline.py --mode coupling --plots --validate
-```
-
-## Validation and Tests
-
-Validation only:
-
-```bash
-python analysis/validate_sbup3.py --ref-csv analysis/data/gaas_dielectric_reference.csv
-```
-
-Unit tests:
+Tests:
 
 ```bash
 python -m unittest discover -s tests
 ```
 
-## Outputs
+## Reproduce the paper
 
-- `sbe/*.npy` and `sbe/transition_model.json`
-- `uppe/outputs/*.npy`
-- `analysis/figures/*.png`
-- `analysis/reports/*.json`
+The CPC manuscript's sequential baseline was rerun from a clean commit
+(`624c32e`). To repeat it from a clean checkout:
 
-## Repository Layout
+```bash
+archive/2026-12-02-manuscript-rerun/rerun.sh /path/to/python
+python analysis/plot_cpc_figures.py --out-dir figures
+```
 
-- `analysis/` pipeline, plotting, validation, calibration utilities
-- `sbe/` SBE solver
-- `uppe/` UPPE propagation and dispersion
-- `coupling/` iterative SBE/UPPE loop
-- `dft/` GPAW-based ground-state and response scripts
-- `tests/` unit tests
-- `docs/` manuscript and extended notes
+`rerun.sh` checks all seven DFT and transition inputs against their recorded
+checksums before running, and refuses to start on a modified tree. See
+[archive/2026-12-02-manuscript-rerun/README.md](archive/2026-12-02-manuscript-rerun/README.md)
+for the reproduced values.
 
-## Advanced Usage
+## Key result
 
-Detailed knobs (calibration, probe settings, multi-transition controls, dispersion switches, manual DFT/LR-TDDFT commands) are documented in [docs/advanced.md](/Users/denniswayo/sbup3-ultrafast/docs/advanced.md).
+For local coupling, only the field-dependent part of the polarization should
+enter the propagation source. Subtracting an analytic linear susceptibility
+leaves a discretization error: refining the propagation or time step changes
+the 100 µm output field by 7–11%. Subtracting the population-frozen SBE
+response computed on the same time grid (the matched-discrete residual)
+reduces both changes to below 5 × 10⁻⁶.
+
+![Numerical checks](docs/figures/coupling_checks.png)
+
+*(a) Change in the SBE optical-shape error when the time step is halved, and
+deviation of the drive-doubling ratio from 2. (b) Relative change of the
+central output field when one control is refined.*
+
+SBUP³ is a reduced model, not a first-principles simulation: the fitted
+density and oscillator scale are model parameters, and the calibrated optical
+constants do not match measured GaAs quantitatively.
+
+## Layout
+
+| Path | Contents |
+| --- | --- |
+| `sbe/` | reduced multi-transition SBE solver (RK4) |
+| `uppe/` | real-field UPPE propagator |
+| `coupling/` | iterative SBE-UPPE loop |
+| `analysis/` | pipeline, calibration, validation and plotting |
+| `dft/` | optional GPAW scripts for regenerating the dielectric input |
+| `archive/` | dated, checksummed records of reported runs |
+| `tests/` | unit tests |
+
+Calibration, probe, dispersion and DFT options are described in
+[docs/advanced.md](docs/advanced.md).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
