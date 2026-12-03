@@ -186,10 +186,10 @@ fi
 
 log "Running pipeline"
 printf '[run_all] Command: %q' "$PYTHON_BIN"
-printf ' %q' analysis/run_pipeline.py "${PIPELINE_ARGS[@]}" "${EXTRA_ARGS[@]}"
+printf ' %q' analysis/run_pipeline.py "${PIPELINE_ARGS[@]}" ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"}
 printf '\n'
 
-"$PYTHON_BIN" analysis/run_pipeline.py "${PIPELINE_ARGS[@]}" "${EXTRA_ARGS[@]}"
+"$PYTHON_BIN" analysis/run_pipeline.py "${PIPELINE_ARGS[@]}" ${EXTRA_ARGS[@]+"${EXTRA_ARGS[@]}"}
 
 log "Done"
 log "Figures: analysis/figures/"
