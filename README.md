@@ -65,20 +65,17 @@ checksums before running, and refuses to start on a modified tree. See
 [archive/2026-12-02-manuscript-rerun/README.md](archive/2026-12-02-manuscript-rerun/README.md)
 for the reproduced values.
 
-## Key result
+## GaAs optical input
 
-For local coupling, only the field-dependent part of the polarization should
-enter the propagation source. Subtracting an analytic linear susceptibility
-leaves a discretization error: refining the propagation or time step changes
-the 100 µm output field by 7–11%. Subtracting the population-frozen SBE
-response computed on the same time grid (the matched-discrete residual)
-reduces both changes to below 5 × 10⁻⁶.
+The model starts from a periodic PBE dielectric calculation of GaAs, compared
+here with measured data. The ticks mark the 16 effective oscillator centres
+that the SBE stage integrates; the shaded band is the 1.57–2.98 eV window used
+for calibration.
 
-![Numerical checks](docs/figures/coupling_checks.png)
+![GaAs optical input](docs/figures/reference_optics.png)
 
-*(a) Change in the SBE optical-shape error when the time step is halved, and
-deviation of the drive-doubling ratio from 2. (b) Relative change of the
-central output field when one control is refined.*
+*(a) Absorption coefficient and (b) refractive index: PBE input (dashed),
+Jellison 1992 (line) and Aspnes 1986 (circles).*
 
 SBUP³ is a reduced model, not a first-principles simulation: the fitted
 density and oscillator scale are model parameters, and the calibrated optical
